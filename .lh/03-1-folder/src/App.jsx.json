@@ -1,0 +1,26 @@
+{
+    "sourceFile": "03-1-folder/src/App.jsx",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1797493449463,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1797493506755,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n function App(){\n-  return 'hello'\n+  return \n \n }\n export default App\n\\ No newline at end of file\n"
+                },
+                {
+                    "date": 1797493513116,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -1,6 +1,6 @@\n import React from 'react'\n function App(){\n-  return <h1\n+  return <h1></h1>Hello React</h1>\n \n }\n export default App\n\\ No newline at end of file\n"
+                }
+            ],
+            "date": 1797493449463,
+            "name": "Commit-0",
+            "content": "import\nfunction App(){\n  return 'hello'\n\n}\nexport default App"
+        }
+    ]
+}
